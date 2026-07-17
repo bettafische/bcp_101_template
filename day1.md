@@ -1,5 +1,5 @@
 ---
-title: Day 1 - welcome and introduction!
+title: Day 1 - TODAY IS JULY 17TH!
 layout: home
 nav_order: 2
 ---
